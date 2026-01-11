@@ -1,0 +1,1399 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Конференция здоровья — Омск, 1 февраля 2026</title>
+  <meta name="description" content="Конференция здоровья в Омске: микробиота кишечника и здоровье ребёнка. 1 февраля 2026 • ГК «Турист», Восточный конференц-зал." />
+
+  <!-- Шрифт (можно удалить — останутся системные) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root{
+      --bg: #faf7f2;
+      --bg2:#f6fbfb;
+      --card:#ffffffcc;
+      --stroke:#e7e1d8;
+      --text:#1f2328;
+      --muted:#55606b;
+      --brand:#2aa7a1;
+      --brand2:#79d3b4;
+      --accent:#f1b38f;
+      --shadow: 0 18px 45px rgba(31,35,40,.08);
+      --radius: 18px;
+      --radius2: 28px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Manrope, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 15% 10%, rgba(121,211,180,.35), transparent 55%),
+        radial-gradient(700px 420px at 85% 15%, rgba(241,179,143,.28), transparent 60%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+      overflow-x:hidden;
+    }
+
+    a{color:inherit}
+    .container{width:min(1120px, 92vw); margin:0 auto}
+
+    /* Header */
+    .header{
+      position:sticky;
+      top:0;
+      z-index:50;
+      backdrop-filter: blur(12px);
+      background: rgba(250,247,242,.65);
+      border-bottom: 1px solid rgba(231,225,216,.7);
+    }
+    .header-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      padding:14px 0;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      text-decoration:none;
+    }
+    .logo{
+      width:36px;
+      height:36px;
+      border-radius:12px;
+      background: radial-gradient(circle at 30% 30%, #fff, rgba(255,255,255,.2)),
+                  linear-gradient(135deg, var(--brand) 0%, var(--brand2) 100%);
+      box-shadow: 0 10px 25px rgba(42,167,161,.18);
+      border:1px solid rgba(255,255,255,.55);
+    }
+    .brand-title{line-height:1.1}
+    .brand-title b{display:block; font-size:14px}
+    .brand-title span{display:block; font-size:12px; color:var(--muted)}
+
+    .nav{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    .nav a{
+      text-decoration:none;
+      font-size:13px;
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius:999px;
+    }
+    .nav a:hover{background:rgba(42,167,161,.08); color:var(--text)}
+
+    /* Buttons */
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:12px 16px;
+      border-radius:999px;
+      border:1px solid rgba(231,225,216,.9);
+      background: rgba(255,255,255,.75);
+      color:var(--text);
+      text-decoration:none;
+      font-weight:700;
+      font-size:14px;
+      cursor:pointer;
+      transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+      box-shadow: 0 10px 25px rgba(31,35,40,.06);
+    }
+    .btn:hover{transform: translateY(-1px); box-shadow: 0 16px 32px rgba(31,35,40,.08)}
+    .btn:active{transform: translateY(0px)}
+
+    .btn.primary{
+      border:1px solid rgba(42,167,161,.25);
+      background: linear-gradient(135deg, var(--brand) 0%, var(--brand2) 100%);
+      color:#08312f;
+    }
+    .btn.ghost{
+      background: transparent;
+      border:1px solid rgba(42,167,161,.28);
+      color:#0b3a37;
+    }
+    .btn.small{padding:10px 14px; font-size:13px}
+
+    /* Hero */
+    .hero{padding:44px 0 18px}
+    .grid{
+      display:grid;
+      grid-template-columns: 1.12fr .88fr;
+      gap:22px;
+      align-items:stretch;
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:8px 12px;
+      border-radius:999px;
+      background: rgba(255,255,255,.62);
+      border:1px solid rgba(231,225,216,.8);
+      color:#0b3a37;
+      font-weight:700;
+      font-size:13px;
+    }
+    h1{
+      margin:14px 0 10px;
+      font-size: clamp(34px, 4vw, 52px);
+      line-height:1.05;
+      letter-spacing:-.02em;
+    }
+    .lead{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size:16px;
+      line-height:1.6;
+      max-width: 58ch;
+    }
+
+    .cta{display:flex; gap:10px; flex-wrap:wrap; margin:18px 0 18px}
+
+    .meta{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+    }
+    .meta-card{
+      padding:12px 14px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.7);
+      border:1px solid rgba(231,225,216,.85);
+      box-shadow: 0 10px 25px rgba(31,35,40,.05);
+      font-size:13px;
+      color:var(--muted);
+    }
+    .meta-card b{color:var(--text)}
+
+    .card{
+      background: rgba(255,255,255,.66);
+      border:1px solid rgba(231,225,216,.9);
+      border-radius: var(--radius2);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .card-inner{padding:18px}
+
+    .speaker-mini{
+      display:flex;
+      gap:14px;
+      align-items:center;
+    }
+    .speaker-mini img{
+      width:74px;
+      height:74px;
+      border-radius: 18px;
+      object-fit:cover;
+      border:1px solid rgba(231,225,216,.9);
+      box-shadow: 0 10px 25px rgba(31,35,40,.08);
+    }
+    .speaker-mini .name{font-weight:800; font-size:14px}
+    .speaker-mini .role{color:var(--muted); font-size:12px; margin-top:2px}
+    .divider{height:1px; background: rgba(231,225,216,.9); margin:14px 0}
+
+    .list{margin:0; padding:0; list-style:none; display:grid; gap:10px}
+    .li{
+      display:flex; gap:10px; align-items:flex-start;
+      padding:10px 12px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.7);
+      border:1px solid rgba(231,225,216,.8);
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.45;
+    }
+    .dot{
+      width:10px; height:10px; margin-top:4px;
+      border-radius:999px;
+      background: linear-gradient(135deg, var(--brand) 0%, var(--accent) 100%);
+      flex:none;
+    }
+
+    /* Sections */
+    section{scroll-margin-top:92px}
+    .section{padding:34px 0}
+    .section h2{
+      margin:0 0 10px;
+      font-size: clamp(22px, 2.4vw, 30px);
+      letter-spacing:-.01em;
+    }
+    .section p.sub{
+      margin:0 0 18px;
+      color:var(--muted);
+      line-height:1.6;
+      max-width: 75ch;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap:14px;
+    }
+    .topic{
+      padding:16px;
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.72);
+      border:1px solid rgba(231,225,216,.9);
+      box-shadow: 0 10px 25px rgba(31,35,40,.05);
+    }
+    .topic b{display:block; font-size:15px; margin-bottom:6px}
+    .topic p{margin:0; color:var(--muted); line-height:1.55; font-size:13px}
+
+    .two-col{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:16px;
+      align-items:start;
+    }
+
+    .speaker{
+      display:grid;
+      grid-template-columns: 160px 1fr;
+      gap:16px;
+      align-items:start;
+    }
+    .speaker img{
+      width:160px;
+      height:200px;
+      object-fit:cover;
+      border-radius: 24px;
+      border:1px solid rgba(231,225,216,.9);
+      box-shadow: 0 18px 40px rgba(31,35,40,.10);
+      background:#fff;
+    }
+    .chips{display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 0}
+    .chip{
+      display:inline-flex;
+      padding:8px 10px;
+      border-radius:999px;
+      background: rgba(42,167,161,.10);
+      border:1px solid rgba(42,167,161,.18);
+      color:#0b3a37;
+      font-size:12px;
+      font-weight:700;
+    }
+
+    .venue-grid{
+      display:grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap:16px;
+      align-items:stretch;
+    }
+    .map-wrap{
+      border-radius: var(--radius2);
+      overflow:hidden;
+      border:1px solid rgba(231,225,216,.9);
+      background: rgba(255,255,255,.6);
+      box-shadow: var(--shadow);
+      min-height: 340px;
+      position:relative;
+    }
+    #map{width:100%; height:100%; min-height:340px}
+    .map-fallback{
+      position:absolute;
+      inset:0;
+      display:none;
+      padding:18px;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:var(--muted);
+      background: rgba(255,255,255,.82);
+    }
+
+    .price{
+      display:flex;
+      align-items:flex-end;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    .price .big{font-size:32px; font-weight:900; letter-spacing:-.02em}
+    .price .small{color:var(--muted); font-size:13px}
+
+    .inc{margin:14px 0 0; padding:0; list-style:none; display:grid; gap:10px}
+    .inc li{display:flex; gap:10px; color:var(--muted); font-size:13px; line-height:1.5}
+    .tick{width:18px; height:18px; border-radius:6px; background: rgba(121,211,180,.35); border:1px solid rgba(42,167,161,.20); flex:none; display:grid; place-items:center}
+
+    .faq{display:grid; gap:10px}
+    details{
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.72);
+      border:1px solid rgba(231,225,216,.9);
+      padding:14px 16px;
+      box-shadow: 0 10px 25px rgba(31,35,40,.05);
+    }
+    summary{cursor:pointer; font-weight:800}
+    details p{margin:10px 0 0; color:var(--muted); line-height:1.6; font-size:13px}
+
+    /* Footer */
+    footer{padding:26px 0 44px; color:var(--muted)}
+    .foot{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+      border-top:1px solid rgba(231,225,216,.75);
+      padding-top:18px;
+    }
+    .foot small{display:block; line-height:1.6}
+
+    /* Modal */
+    .modal{
+      position:fixed; inset:0;
+      display:none;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+      background: rgba(16,18,20,.45);
+      z-index:100;
+    }
+    .modal.open{display:flex}
+    .modal-card{
+      width:min(560px, 94vw);
+      border-radius: 26px;
+      background: rgba(255,255,255,.92);
+      border:1px solid rgba(231,225,216,.9);
+      box-shadow: 0 28px 80px rgba(0,0,0,.22);
+      overflow:hidden;
+    }
+    .modal-head{
+      padding:16px 18px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      border-bottom:1px solid rgba(231,225,216,.9);
+      background: linear-gradient(135deg, rgba(42,167,161,.10), rgba(241,179,143,.10));
+    }
+    .x{
+      border:none;
+      background: rgba(255,255,255,.65);
+      width:38px;
+      height:38px;
+      border-radius: 14px;
+      cursor:pointer;
+      border:1px solid rgba(231,225,216,.9);
+    }
+    .modal-body{padding:18px}
+    .modal-body.scroll{max-height: min(72vh, 700px); overflow:auto}
+    .form{display:grid; gap:10px}
+    label{font-size:12px; color:var(--muted); font-weight:700}
+    input{
+      width:100%;
+      padding:12px 12px;
+      border-radius: 14px;
+      border:1px solid rgba(231,225,216,.95);
+      background: rgba(255,255,255,.8);
+      font: inherit;
+      outline:none;
+    }
+    input:focus{border-color: rgba(42,167,161,.45); box-shadow: 0 0 0 4px rgba(42,167,161,.12)}
+    .form-row{display:grid; grid-template-columns: 1fr 1fr; gap:10px}
+    .note{color:var(--muted); font-size:12px; line-height:1.5}
+
+    .consent{
+      display:flex;
+      gap:10px;
+      align-items:flex-start;
+      padding:12px 12px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.7);
+      border:1px solid rgba(231,225,216,.85);
+    }
+    .consent input{
+      width:18px;
+      height:18px;
+      margin-top:2px;
+      padding:0;
+      border-radius:6px;
+      accent-color: var(--brand);
+    }
+    .consent .text{
+      font-size:12px;
+      color:var(--muted);
+      line-height:1.5;
+      font-weight:600;
+    }
+    .consent a{
+      color:#0b3a37;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* Sticky CTA */
+    .sticky-cta{
+      position:fixed;
+      left:50%;
+      transform: translateX(-50%);
+      bottom:14px;
+      width:min(980px, 92vw);
+      display:none;
+      z-index:60;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .sticky-cta .bar{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      padding:10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.86);
+      border:1px solid rgba(231,225,216,.9);
+      box-shadow: 0 18px 45px rgba(31,35,40,.12);
+      backdrop-filter: blur(10px);
+    }
+    .sticky-cta .txt{font-size:13px; color:var(--muted)}
+    .sticky-cta .txt b{color:var(--text)}
+
+    /* чтобы нижняя панель НЕ перекрывала контент */
+    body.has-sticky{padding-bottom: 92px}
+
+    /* Responsive */
+    @media (max-width: 920px){
+      .hero{padding:26px 0 10px}
+      .grid{grid-template-columns: 1fr}
+      .meta{grid-template-columns: 1fr}
+      .cards{grid-template-columns: 1fr}
+      .two-col{grid-template-columns: 1fr}
+      .venue-grid{grid-template-columns: 1fr}
+      .speaker{grid-template-columns: 120px 1fr}
+      .speaker img{width:120px; height:150px; border-radius:20px}
+      .card-inner{padding:14px}
+      .cta{margin:14px 0 14px}
+      .cta .btn, .cta a{flex:1 1 220px}
+      .nav{display:none}
+      .sticky-cta{display:block}
+    }
+
+    @media (max-width: 520px){
+      /* В блоке "Место проведения" — две кнопки в ряд (50/50) */
+      .venue-cta{display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:10px; width:100%; align-items:stretch; justify-items:stretch}
+      .venue-cta .btn{width:100%}
+
+      /* Сделать CTA-кнопки компактнее и менее "огромными" */
+      .cta{gap:8px; align-items:center}
+      .cta .btn, .cta a{
+        padding:10px 14px;
+        font-size:13px;
+        border-radius: 18px;
+        width: min(360px, 100%);
+      }
+      .btn.small{padding:9px 12px; font-size:12.5px; border-radius: 16px}
+
+      /* Хедер: чтобы "Забронировать место" не раздувало кнопку */
+      .header .btn{padding:9px 12px; font-size:12.5px; border-radius: 16px; white-space:nowrap}
+
+      /* Sticky bar на мобилке — визуально компактнее */
+      body.has-sticky{padding-bottom: 104px}
+      .sticky-cta{bottom:10px}
+      .sticky-cta .bar{border-radius:18px}
+      .sticky-cta .txt{display:none}
+      .sticky-cta .bar .btn{width:100%}
+
+      /* Текст/хедер */
+      h1{font-size: clamp(28px, 8vw, 40px)}
+      .lead{font-size:15px}
+      .header-inner{padding:12px 0}
+      .brand-title span{display:none}
+      .badge{font-size:12px}
+
+      /* Секции */
+      .speaker{grid-template-columns: 1fr}
+      .speaker img{width:100%; height:auto; aspect-ratio: 4 / 5; border-radius:22px}
+
+      /* Форма/модалки */
+      .form-row{grid-template-columns: 1fr}
+      .modal{padding:12px}
+      .modal-card{width:100%; border-radius:22px}
+      .modal-body.scroll{max-height: 78vh}
+
+      .meta-card{font-size:12px}
+      .topic b{font-size:14px}
+    }
+
+    @media (max-width: 360px){
+      /* На очень узких экранах две кнопки могут быть тесными */
+      .venue-cta{grid-template-columns: 1fr}
+    }
+
+    @media (prefers-reduced-motion: reduce){{
+      *{transition:none !important; scroll-behavior:auto !important}
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="На главную">
+        <div class="logo" aria-hidden="true"></div>
+        <div class="brand-title">
+          <b>Конференция здоровья</b>
+          <span>Омск • 1 февраля 2026</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Навигация">
+        <a href="#topics">Темы</a>
+        <a href="#speaker">Спикер</a>
+        <a href="#venue">Место</a>
+        <a href="#tickets">Билет</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <button class="btn primary small" type="button" data-open-booking>
+        Забронировать место
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container grid">
+        <div>
+          <div class="badge">📍 Омск • 1 февраля 2026 • ГК «Турист»</div>
+          <h1>Конференция здоровья</h1>
+          <p class="lead">
+            Два больших доклада — без лишней теории: про микробиоту кишечника и то, что <i>действительно</i> влияет на здоровье ребёнка.
+          </p>
+
+          <div class="cta">
+            <button class="btn primary" type="button" data-open-booking>
+              🎟️ Забронировать Место
+            </button>
+            <a class="btn ghost" href="https://2gis.ru/omsk/directions/points/%7C73.373638%2C54.979867" target="_blank" rel="noopener">
+              🧭 Проложить маршрут
+            </a>
+          </div>
+
+          <div class="meta">
+            <div class="meta-card">
+              <b>Где:</b> ул. Броз Тито, дом 2 • ГК «Турист» • Восточный конференц-зал
+            </div>
+            <div class="meta-card">
+              <b>Стоимость участия:</b> 1500 ₽
+            </div>
+          </div>
+        </div>
+
+        <aside class="card" aria-label="Карточка мероприятия">
+          <div class="card-inner">
+            <div class="speaker-mini">
+              <img src="https://hello-doc.storage.yandexcloud.net/hello-doc/site_photo/274ea425fd09717a510475aecbc4d971/7ffab934-e57d-4cda-a38e-b0b316346caf.jpg" alt="Владимир Викторович Чикунов" loading="lazy" />
+              <div>
+                <div class="name">Владимир Викторович Чикунов</div>
+                <div class="role">Главный спикер • к.м.н., гастроэнтеролог, диетолог, педиатр</div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <ul class="list" aria-label="Ключевые моменты">
+              <li class="li"><span class="dot"></span> Практические выводы и понятные инструменты для семьи и здоровья ребёнка.</li>
+              <li class="li"><span class="dot"></span> Разберём мифы вокруг «микробиоты» и питания — что работает, а что нет.</li>
+              <li class="li"><span class="dot"></span> Удобное место в центре Омска + карта и маршрут в 2ГИС.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="topics">
+      <div class="container">
+        <h2>Темы конференции</h2>
+        <p class="sub">Два доклада, которые закрывают самые частые вопросы родителей и взрослых, кто хочет выстроить здоровье на понятной базе.</p>
+
+        <div class="cards">
+          <article class="topic">
+            <b>1. Микробиота кишечника — кто на самом деле здесь главный?</b>
+            <p>
+              Роль микробиоты: что подтверждено исследованиями, что является маркетингом, и где проходит граница между «помочь» и «навредить».
+            </p>
+          </article>
+          <article class="topic">
+            <b>2. От каши до гаджетов — что на самом деле влияет на здоровье ребёнка?</b>
+            <p>
+              Питание, сон, стресс, активность и цифровая среда: как собрать устойчивые привычки, которые работают в реальной жизни.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="speaker">
+      <div class="container">
+        <h2>Главный спикер</h2>
+        <p class="sub">Владимир Викторович Чикунов — врач и преподаватель, который умеет объяснять сложное простым языком.</p>
+
+        <div class="card">
+          <div class="card-inner speaker">
+            <img src="https://hello-doc.storage.yandexcloud.net/hello-doc/site_photo/274ea425fd09717a510475aecbc4d971/7ffab934-e57d-4cda-a38e-b0b316346caf.jpg" alt="Владимир Викторович Чикунов" loading="lazy" />
+            <div>
+              <div style="font-weight:900; font-size:18px; letter-spacing:-.01em;">Владимир Викторович Чикунов</div>
+              <div style="color:var(--muted); margin-top:6px; line-height:1.6;">
+                к.м.н., гастроэнтеролог, диетолог, педиатр. Врач высшей категории, доцент, автор и соавтор более 250 научных публикаций.
+              </div>
+              <div class="chips" aria-label="Квалификация">
+                <span class="chip">кандидат мед. наук</span>
+                <span class="chip">гастроэнтерология</span>
+                <span class="chip">диетология</span>
+                <span class="chip">педиатрия</span>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="two-col">
+                <div>
+                  <div style="font-weight:900; margin-bottom:8px;">О чём будет говорить</div>
+                  <ul class="inc">
+                    <li><span class="tick">✓</span>Как понимать «здоровье кишечника» без крайностей и модных страшилок.</li>
+                    <li><span class="tick">✓</span>Какие привычки дают наибольший вклад в здоровье ребёнка.</li>
+                    <li><span class="tick">✓</span>Как делать выбор: еда, добавки, обследования, гаджеты — без лишних трат.</li>
+                  </ul>
+                </div>
+                <div>
+                  <div style="font-weight:900; margin-bottom:8px;">Официальные источники</div>
+                  <div class="li" style="margin-bottom:10px;"><span class="dot"></span>
+                    Профиль Hello, Doc!: <a href="https://hellodoc.app/pro/drchikunov/" target="_blank" rel="noopener">hellodoc.app/pro/drchikunov</a>
+                  </div>
+                  <div class="li"><span class="dot"></span>
+                    Страница ВК может быть недоступна в некоторых сетях/браузерах: <a href="https://vk.com/drchikunov" target="_blank" rel="noopener">vk.com/drchikunov</a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="venue">
+      <div class="container">
+        <h2>Место проведения</h2>
+        <p class="sub">Омск, ул. Броз Тито, дом 2 • ГК «Турист» • Восточный конференц-зал</p>
+
+        <div class="venue-grid">
+          <div class="card">
+            <div class="card-inner">
+              <div style="font-weight:900; font-size:16px; margin-bottom:8px;">Адрес</div>
+              <div style="color:var(--muted); line-height:1.7;">
+                <b>ГК «Турист»</b><br />
+                ул. Броз Тито, дом 2, Омск<br />
+                Восточный конференц-зал
+              </div>
+
+              <div class="cta venue-cta" style="margin-top:14px;">
+                <a class="btn ghost" href="https://2gis.ru/omsk/firm/282003257694231" target="_blank" rel="noopener">🗺️ Открыть в 2ГИС</a>
+                <a class="btn" href="https://2gis.ru/omsk/directions/points/%7C73.373486%2C54.980072%3B282003257694231" target="_blank" rel="noopener">🧭 Проложить маршрут</a>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="note">
+                Если карта ниже не отображается (бывает из-за ограничений браузера/сети), используйте кнопки «Открыть в 2ГИС» или «Проложить маршрут».
+              </div>
+            </div>
+          </div>
+
+          <div class="map-wrap" aria-label="Карта 2ГИС">
+            <div id="map"></div>
+            <div class="map-fallback" id="mapFallback">
+              <div>
+                <div style="font-weight:900; margin-bottom:6px;">Карта временно недоступна</div>
+                <div style="margin-bottom:12px;">Откройте место проведения в 2ГИС по ссылке:</div>
+                <a class="btn" href="https://2gis.ru/omsk/firm/282003257694231" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="tickets">
+      <div class="container">
+        <h2>Билет</h2>
+        <p class="sub">Стоимость участия фиксированная. Количество мест в зале ограничено.</p>
+
+        <div class="two-col">
+          <div class="card">
+            <div class="card-inner">
+              <div class="price">
+                <div class="big">1500 ₽</div>
+                <div class="small">за одного участника</div>
+              </div>
+
+              <ul class="inc" aria-label="Что включено">
+                <li><span class="tick">✓</span>Участие в конференции и доступ ко всем докладам.</li>
+                <li><span class="tick">✓</span>Возможность задать вопросы спикеру (по регламенту).</li>
+                <li><span class="tick">✓</span>Материалы/ссылки после мероприятия (если предусмотрено организатором).</li>
+              </ul>
+
+              <div class="cta" style="margin-top:16px;">
+                <button class="btn primary" type="button" data-open-booking>Забронировать Место</button>
+                <a class="btn" href="#venue">Как добраться</a>
+              </div>
+
+              <div class="note" style="margin-top:10px;">
+                После подтверждения бронирования заявка будет отправлена организатору на обработку.
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-inner">
+              <div style="font-weight:900; font-size:16px; margin-bottom:8px;">Для кого</div>
+              <div style="color:var(--muted); line-height:1.7;">
+                Родители, специалисты и все, кто хочет разобраться в теме здоровья без крайностей и противоречивых советов.
+              </div>
+
+              <div class="divider"></div>
+
+              <div style="font-weight:900; margin-bottom:8px;">Формат</div>
+              <ul class="inc">
+                <li><span class="tick">✓</span>2 ключевых доклада</li>
+                <li><span class="tick">✓</span>Ответы на вопросы</li>
+                <li><span class="tick">✓</span>Уютная атмосфера и понятные практические выводы</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <h2>FAQ</h2>
+        <p class="sub">Самые частые вопросы. Если нужен дополнительный блок (спонсоры, партнёры, программа по времени) — добавим.</p>
+
+        <div class="faq">
+          <details>
+            <summary>Нужна ли предварительная регистрация?</summary>
+            <p>Да, лучше забронировать место заранее — так мы фиксируем участие и планируем количество мест в зале.</p>
+          </details>
+          <details>
+            <summary>Как оплатить участие?</summary>
+            <p>Оплата на сайте не предусмотрена. После бронирования организатор свяжется с вами по указанным контактам.</p>
+          </details>
+          <details>
+            <summary>Где посмотреть место на карте?</summary>
+            <p>В блоке «Место проведения» встроена карта 2ГИС и есть кнопки «Открыть в 2ГИС» и «Проложить маршрут».</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>
+        <small><b>Конференция здоровья</b><br />Омск • 1 февраля 2026 • ГК «Турист», Восточный конференц-зал</small>
+        <small style="margin-top:10px;">© 2026. Все права на логотипы и фотографии принадлежат их владельцам.</small>
+      </div>
+      <div>
+        <small><b>Быстрые ссылки</b></small>
+        <small>
+          <a href="#tickets">Билет</a> · <a href="#venue">Как добраться</a> · <a href="#speaker">Спикер</a><br />
+          <a href="#" data-open-privacy>Согласие на ПДн</a> · <a href="#" data-open-offer>Договор оферты</a>
+        </small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky CTA (моб.) -->
+  <div class="sticky-cta" aria-label="Быстрое действие">
+    <div class="bar">
+      <div class="txt"><b>1500 ₽</b> • 1 февраля • Омск</div>
+      <button class="btn primary small" type="button" data-open-booking>🎟️ Забронировать</button>
+    </div>
+  </div>
+
+  <!-- Modal: Booking -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-label="Бронирование места">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <div style="font-weight:900;">Забронировать место</div>
+          <div style="color:var(--muted); font-size:12px;">Стоимость участия: 1500 ₽</div>
+        </div>
+        <button class="x" type="button" data-close-booking aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal-body">
+        <form class="form" id="bookingForm">
+          <div class="form-row">
+            <div>
+              <label for="name">Имя и фамилия</label>
+              <input id="name" name="name" placeholder="Иван Иванов" required />
+            </div>
+            <div>
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" placeholder="+7 (___) ___-__-__" required />
+            </div>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required />
+          </div>
+
+          <div class="consent" role="group" aria-label="Согласие на обработку персональных данных">
+            <input id="consent" name="consent" type="checkbox" required />
+            <div class="text">
+              Я даю <a href="#" data-open-privacy>согласие на обработку персональных данных</a>.
+            </div>
+          </div>
+
+          <div class="cta" style="margin:12px 0 8px;">
+            <button class="btn primary" type="submit">Подтвердить бронирование</button>
+          </div>
+          <div class="note" id="bookingNote">
+            После отправки заявки мы свяжемся с вами по указанным контактам.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Success -->
+  <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-label="Заявка отправлена">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <div style="font-weight:900;">Заявка отправлена</div>
+          <div style="color:var(--muted); font-size:12px;">Спасибо за бронирование</div>
+        </div>
+        <button class="x" type="button" data-close-success aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="text-align:center; padding:10px 4px;">
+          <div style="font-size:38px; line-height:1; margin:4px 0 10px;">✅</div>
+          <div style="font-weight:900; font-size:20px; letter-spacing:-.01em;">До встречи в Конференц-Зале</div>
+          <div style="color:var(--muted); font-size:13px; margin-top:10px; line-height:1.6;">
+            Мы получили вашу заявку и свяжемся с вами по указанным контактам.
+          </div>
+          <div class="cta" style="margin:14px 0 0; justify-content:center;">
+            <button class="btn primary" type="button" data-close-success>Понятно</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Privacy -->
+  <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-label="Согласие на обработку персональных данных">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <div style="font-weight:900;">Согласие на обработку персональных данных</div>
+          <div style="color:var(--muted); font-size:12px;">Для бронирования и участия в мероприятии</div>
+        </div>
+        <button class="x" type="button" data-close-privacy aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal-body scroll">
+        <div style="color:var(--muted); line-height:1.75;">
+          <p style="margin-top:0;">
+            Я, пользователь сайта, действуя свободно, своей волей и в своём интересе, даю <b>согласие</b> на обработку моих персональных данных
+            организатору мероприятия <b>«Конференция здоровья»</b> (далее — «Оператор»).
+          </p>
+
+          <p>
+            <b>Состав данных:</b> фамилия и имя, номер телефона, адрес электронной почты, а также иные сведения, которые я сообщаю при бронировании/оплате.
+          </p>
+
+          <p>
+            <b>Цели обработки:</b> обработка заявки на участие, связь по вопросам участия, направление организационных сообщений,
+            оформление и учёт оплаты (при наличии), исполнение договорных обязательств и требований законодательства.
+          </p>
+
+          <p>
+            <b>Действия с данными:</b> сбор, запись, систематизация, накопление, хранение, уточнение, использование, передача (при необходимости
+            платёжным и сервисным партнёрам — в пределах цели), блокирование, удаление.
+          </p>
+
+          <p>
+            <b>Срок:</b> до достижения целей обработки либо до отзыва согласия, если иное не требуется по закону.
+          </p>
+
+          <p style="margin-bottom:0;">
+            <b>Отзыв согласия:</b> может быть направлен Оператору по контактам организатора.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Offer -->
+  <div class="modal" id="offerModal" role="dialog" aria-modal="true" aria-label="Договор оферты">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <div style="font-weight:900;">Договор оферты</div>
+          <div style="color:var(--muted); font-size:12px;">Публичная оферта на участие в мероприятии</div>
+        </div>
+        <button class="x" type="button" data-close-offer aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal-body scroll">
+        <div style="color:var(--muted); line-height:1.75;">
+          <p style="margin-top:0;">
+            Настоящий документ является публичной офертой организатора мероприятия <b>«Конференция здоровья»</b> (далее — «Организатор»)
+            о заключении договора оказания услуг (участия в мероприятии) с любым дееспособным лицом (далее — «Участник»).
+          </p>
+
+          <p>
+            <b>1. Предмет</b><br />
+            1.1. Организатор обязуется предоставить Участнику право участия в мероприятии <b>«Конференция здоровья»</b>,
+            дата проведения: <b>1 февраля 2026</b>, место: <b>Омск, ул. Броз Тито, дом 2, ГК «Турист», Восточный конференц-зал</b>,
+            а Участник обязуется оплатить участие.
+          </p>
+
+          <p>
+            <b>2. Стоимость и порядок оплаты</b><br />
+            2.1. Стоимость участия составляет <b>1500 (одна тысяча пятьсот) рублей</b> за одного Участника.<br />
+            2.2. Оплата производится способом, указанным Организатором (платёжная ссылка/касса). Факт оплаты является акцептом оферты.
+          </p>
+
+          <p>
+            <b>3. Права и обязанности сторон</b><br />
+            3.1. Участник обязуется указать достоверные контактные данные при бронировании/оплате.<br />
+            3.2. Организатор вправе изменять организационные детали (регламент/время/часть программы) без ухудшения сути услуги и
+            уведомлять Участника по указанным контактам.
+          </p>
+
+          <p>
+            <b>4. Возвраты и отмена</b><br />
+            4.1. Правила возврата: [укажите условия возврата до даты мероприятия, сроки, удержание комиссии эквайринга при необходимости].<br />
+            4.2. В случае отмены мероприятия по инициативе Организатора Участнику возвращается уплаченная сумма в порядке и сроки,
+            установленные Организатором и/или платёжным сервисом.
+          </p>
+
+          <p>
+            <b>5. Персональные данные</b><br />
+            5.1. Участник подтверждает согласие на обработку персональных данных на условиях документа
+            <a href="#" data-open-privacy>«Согласие на обработку персональных данных»</a>.
+          </p>
+
+          <p style="margin-bottom:0;">
+            <b>6. Реквизиты Организатора (заполнить)</b><br />
+            [Организатор: ИП/ООО, ИНН, ОГРНИП/ОГРН, адрес], e-mail: [почта], телефон: [телефон].
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2ГИС карта (Raster JS API) -->
+  <script src="https://maps.api.2gis.ru/2.0/loader.js?pkg=full&skin=light"></script>
+
+  <script>
+    // Debug helper
+    // ВАЖНО: некоторые окружения/валидаторы трактуют console.error как падение.
+    // Поэтому debug включается только если открыть страницу с ?debug=1
+    const __DBG = new URLSearchParams(location.search).has('debug');
+    const __log = (...args) => { if (__DBG) console.log('[health-conf]', ...args); };
+    const __warn = (...args) => { if (__DBG) console.warn('[health-conf]', ...args); };
+    const __err = (...args) => { if (__DBG) console.error('[health-conf]', ...args); };
+
+    __log('init', { ua: navigator.userAgent, url: location.href, ts: new Date().toISOString(), vw: window.innerWidth });
+
+    // Sticky bar enable/disable (mobile)
+    const stickyBar = document.querySelector('.sticky-cta');
+    function updateSticky(){
+      const isMobile = window.matchMedia('(max-width: 920px)').matches;
+      const scrolledPast = window.scrollY > 160; // показываем после небольшой прокрутки
+      const shouldShow = isMobile && scrolledPast;
+
+      if (shouldShow) {
+        document.body.classList.add('has-sticky');
+        if (stickyBar) stickyBar.style.display = 'block';
+      } else {
+        document.body.classList.remove('has-sticky');
+        if (stickyBar) stickyBar.style.display = 'none';
+      }
+      __log('sticky update', { isMobile, scrolledPast, shouldShow, y: window.scrollY });
+    }
+    window.addEventListener('scroll', updateSticky, { passive: true });
+    window.addEventListener('resize', updateSticky, { passive: true });
+    window.addEventListener('orientationchange', updateSticky, { passive: true });
+    updateSticky();
+
+    // Smooth scroll for anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        if (!id || id === '#') return;
+        const el = document.querySelector(id);
+        if (!el) {
+          __warn('anchor target not found', { id });
+          return;
+        }
+        __log('anchor click', { id });
+        e.preventDefault();
+        el.scrollIntoView({behavior: 'smooth', block: 'start'});
+      });
+    });
+
+    // Modal booking
+    const modal = document.getElementById('bookingModal');
+    
+    const successModal = document.getElementById('successModal');
+const openers = document.querySelectorAll('[data-open-booking]');
+    const closers = document.querySelectorAll('[data-close-booking]');
+
+    // Offer & Privacy modals
+    const offerModal = document.getElementById('offerModal');
+    const privacyModal = document.getElementById('privacyModal');
+
+    function openModal(){
+      __log('modal open');
+      offerModal && offerModal.classList.remove('open');
+      privacyModal && privacyModal.classList.remove('open');
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      const first = modal.querySelector('input');
+      if (first) setTimeout(() => first.focus(), 50);
+    }
+    function closeModal(){
+      __log('modal close');
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function openSuccessModal(){
+      if (!successModal) return;
+      __log('success modal open');
+      // закрываем другие модалки, если вдруг открыты
+      modal && modal.classList.remove('open');
+      offerModal && offerModal.classList.remove('open');
+      privacyModal && privacyModal.classList.remove('open');
+      successModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      const focusEl = successModal.querySelector('[data-close-success]');
+      if (focusEl) setTimeout(() => focusEl.focus(), 50);
+    }
+
+    function closeSuccessModal(){
+      if (!successModal) return;
+      __log('success modal close');
+      successModal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // Success modal close handlers
+    const successClosers = document.querySelectorAll('[data-close-success]');
+    successClosers.forEach(btn => btn.addEventListener('click', () => {
+      __log('close success click');
+      closeSuccessModal();
+    }));
+
+    successModal && successModal.addEventListener('click', (e) => {
+      if (e.target === successModal) {
+        __log('success backdrop click');
+        closeSuccessModal();
+      }
+    });
+
+    // Доп. обработчик ESC для окна успеха (не трогаем существующий)
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && successModal && successModal.classList.contains('open')) {
+        closeSuccessModal();
+      }
+    });
+
+    openers.forEach(btn => btn.addEventListener('click', () => {
+      __log('open booking click', { from: btn.tagName, text: (btn.textContent || '').trim() });
+      openModal();
+    }));
+
+    closers.forEach(btn => btn.addEventListener('click', () => {
+      __log('close booking click');
+      closeModal();
+    }));
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        __log('modal backdrop click');
+        closeModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (modal.classList.contains('open')) closeModal();
+        if (offerModal.classList.contains('open')) closeOfferModal();
+        if (privacyModal.classList.contains('open')) closePrivacyModal();
+      }
+    });
+
+    // Booking form behavior
+    const bookingForm = document.getElementById('bookingForm');
+    const note = document.getElementById('bookingNote');
+
+    // GitHub Pages — статический хостинг. Для отправки писем используем сервис-обработчик формы.
+    // Текущий вариант: FormSubmit (AJAX). ПРИМЕЧАНИЕ: первый раз сервис может попросить подтверждение email.
+    const FORM_ENDPOINT = 'https://formsubmit.co/ajax/rogach_aa@mail.ru';
+
+    function isFormEndpointConfigured(){
+      return typeof FORM_ENDPOINT === 'string' && FORM_ENDPOINT.trim().length > 0;
+    }
+
+    bookingForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const submitBtn = bookingForm.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.style.opacity = '.75';
+        submitBtn.style.pointerEvents = 'none';
+      }
+
+      let fd;
+      try {
+        fd = new FormData(bookingForm);
+        __log('booking submit', {
+          hasName: !!fd.get('name'),
+          hasPhone: !!fd.get('phone'),
+          hasEmail: !!fd.get('email'),
+          consent: fd.get('consent') === 'on'
+        });
+      } catch (err) {
+        __err('booking submit: formdata error', err);
+      }
+
+      if (!fd) {
+        note.textContent = 'Не удалось прочитать данные формы. Попробуйте ещё раз.';
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.style.opacity = '';
+          submitBtn.style.pointerEvents = '';
+        }
+        return;
+      }
+
+      if (!isFormEndpointConfigured()) {
+        __warn('form endpoint not configured');
+        note.textContent = 'Заявка заполнена, но не отправлена: в коде не указан endpoint для отправки (FORM_ENDPOINT).';
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.style.opacity = '';
+          submitBtn.style.pointerEvents = '';
+        }
+        return;
+      }
+
+      // Метаданные о событии
+      fd.append('event', 'Конференция здоровья — Омск, 1 февраля 2026');
+      fd.append('price', '1500');
+      fd.append('page', location.href);
+      fd.append('timestamp', new Date().toISOString());
+
+      // FormSubmit лучше принимает multipart/form-data без ручного Content-Type
+      // чтобы избежать лишнего preflight и проблем с CORS.
+      try {
+        __log('sending booking request', { endpoint: FORM_ENDPOINT });
+        const res = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/json'
+          },
+          body: fd
+        });
+
+        __log('booking response', { ok: res.ok, status: res.status });
+
+        if (res.ok) {
+          note.textContent = 'Спасибо! Заявка отправлена. Мы свяжемся с вами в ближайшее время.';
+          bookingForm.reset();
+          closeModal();
+          openSuccessModal();
+          // Вопрос к ожидаемому поведению: закрывать модалку автоматически?
+          // closeModal();
+        } else {
+          let body = '';
+          try { body = await res.text(); } catch (_) {}
+          __warn('booking submit not ok', { status: res.status, body: (body || '').slice(0, 200) });
+          note.textContent = 'Не удалось отправить заявку. Пожалуйста, попробуйте позже или свяжитесь с организатором.';
+        }
+      } catch (err) {
+        __warn('booking submit: network error', err);
+        note.textContent = 'Ошибка сети. Проверьте подключение к интернету и попробуйте ещё раз.';
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.style.opacity = '';
+          submitBtn.style.pointerEvents = '';
+        }
+      }
+    });
+
+    bookingForm.addEventListener('invalid', (e) => {
+      __warn('form invalid', { field: e.target && e.target.name });
+    }, true);
+
+    // Offer modal behavior
+    const offerOpeners = document.querySelectorAll('[data-open-offer]');
+    const offerClosers = document.querySelectorAll('[data-close-offer]');
+
+    function openOfferModal(){
+      __log('offer modal open');
+      modal.classList.remove('open');
+      privacyModal.classList.remove('open');
+      offerModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      const focusEl = offerModal.querySelector('button[data-close-offer]');
+      if (focusEl) setTimeout(() => focusEl.focus(), 50);
+    }
+
+    function closeOfferModal(){
+      __log('offer modal close');
+      offerModal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    offerOpeners.forEach(el => el.addEventListener('click', (e) => {
+      e.preventDefault();
+      __log('offer link click');
+      openOfferModal();
+    }));
+
+    offerClosers.forEach(el => el.addEventListener('click', () => {
+      __log('offer close click');
+      closeOfferModal();
+    }));
+
+    offerModal.addEventListener('click', (e) => {
+      if (e.target === offerModal) {
+        __log('offer backdrop click');
+        closeOfferModal();
+      }
+    });
+
+    // Privacy modal behavior
+    const privacyOpeners = document.querySelectorAll('[data-open-privacy]');
+    const privacyClosers = document.querySelectorAll('[data-close-privacy]');
+
+    function openPrivacyModal(){
+      __log('privacy modal open');
+      modal.classList.remove('open');
+      offerModal.classList.remove('open');
+      privacyModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      const focusEl = privacyModal.querySelector('button[data-close-privacy]');
+      if (focusEl) setTimeout(() => focusEl.focus(), 50);
+    }
+
+    function closePrivacyModal(){
+      __log('privacy modal close');
+      privacyModal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    privacyOpeners.forEach(el => el.addEventListener('click', (e) => {
+      e.preventDefault();
+      __log('privacy link click');
+      openPrivacyModal();
+    }));
+
+    privacyClosers.forEach(el => el.addEventListener('click', () => {
+      __log('privacy close click');
+      closePrivacyModal();
+    }));
+
+    privacyModal.addEventListener('click', (e) => {
+      if (e.target === privacyModal) {
+        __log('privacy backdrop click');
+        closePrivacyModal();
+      }
+    });
+
+    // 2ГИС Map init
+    const mapFallback = document.getElementById('mapFallback');
+
+    function showMapFallback(){
+      __warn('show map fallback');
+      mapFallback.style.display = 'flex';
+    }
+
+    // Координаты ул. Броз Тито, 2 (Омск)
+    const venueLat = 54.979867;
+    const venueLon = 73.373638;
+
+    try {
+      __log('map: attempting init', { hasDG: !!window.DG, hasThen: !!(window.DG && DG.then) });
+
+      if (!window.DG || !DG.then) {
+        __warn('map: DG not ready');
+        showMapFallback();
+      } else {
+        DG.then(function () {
+          __log('map: DG.then resolved');
+
+          const map = DG.map('map', {
+            center: [venueLat, venueLon],
+            zoom: 16,
+            scrollWheelZoom: false
+          });
+
+          __log('map: created');
+
+          const marker = DG.marker([venueLat, venueLon]).addTo(map);
+          marker.bindPopup(
+            '<b>ГК «Турист»</b><br/>ул. Броз Тито, 2<br/>Восточный конференц-зал'
+          );
+
+          __log('map: marker added');
+        }).catch((e) => {
+          __warn('map: DG.then error', e);
+          showMapFallback();
+        });
+      }
+    } catch (err) {
+      __warn('map init exception', err);
+      showMapFallback();
+    }
+
+    // --- Smoke tests (no UI impact) ---
+    (function runSmokeTests(){
+      try {
+        const asserts = [];
+        const ok = (name, cond) => asserts.push({ name, ok: !!cond });
+
+        ok('bookingModal exists', !!modal);
+        ok('offerModal exists', !!offerModal);
+        ok('privacyModal exists', !!privacyModal);
+        ok('bookingForm exists', !!bookingForm);
+        ok('2gis map container exists', !!document.getElementById('map'));
+        ok('FORM_ENDPOINT configured', isFormEndpointConfigured());
+        ok('stickyBar exists', !!stickyBar);
+        ok('updateSticky is function', typeof updateSticky === 'function');
+
+        const failed = asserts.filter(a => !a.ok);
+        if (failed.length) {
+          __warn('smoke tests failed', failed);
+        } else {
+          __log('smoke tests passed', asserts.map(a => a.name));
+        }
+      } catch (e) {
+        __warn('smoke tests exception', e);
+      }
+    })();
+  </script>
+</body>
+</html>
